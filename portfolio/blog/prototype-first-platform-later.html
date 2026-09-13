@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prototype first, platform later | Sulay Ramos</title>
+    <meta name="description" content="Why a prototype should test the riskiest assumption before a team builds a full platform.">
+    <meta name="theme-color" content="#f8f7f4">
+    <meta property="og:title" content="Prototype first, platform later">
+    <meta property="og:description" content="A prototype is not a smaller product. It is a focused way to test the riskiest assumption.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="../assets/blog/prototype-first.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prototype first, platform later">
+    <meta name="twitter:description" content="A prototype is not a smaller product. It is a focused way to test the riskiest assumption.">
+    <meta name="twitter:image" content="../assets/blog/prototype-first.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="../styles.css?v=blog-layout-4">
+  </head>
+  <body class="blog-page">
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5" /><path d="m12 19-7-7 7-7" /></symbol>
+      <symbol id="icon-file-down" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" /><path d="M14 2v6h6" /><path d="M12 12v6" /><path d="m9 15 3 3 3-3" /></symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1.2" /></symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.58c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.68H9.35V8.98h3.41v1.57h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.29ZM5.33 7.41a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.04H3.55V8.98h3.56v11.47Z" /></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" /><path d="m22 6-10 7L2 6" /></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2 14.9 9.1 22 12 14.9 14.9 12 22 9.1 14.9 2 12 9.1 9.1 12 2Z" /></symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+    </svg>
+    <header class="masthead" aria-label="Primary navigation">
+      <a class="brand" href="/" aria-label="Sulay Ramos home"><strong>Sulay Ramos</strong><span>Software & Operations</span></a>
+      <nav class="main-nav" id="primary-nav" aria-label="Portfolio">
+        <a data-scramble-hover="link" href="/#work"><span data-scramble-hover="target">Work</span></a>
+        <a data-scramble-hover="link" href="/#toolkit"><span data-scramble-hover="target">Toolkit</span></a>
+        <a data-scramble-hover="link" href="/blog.html" aria-current="page"><span data-scramble-hover="target">Blog</span></a>
+        <a data-scramble-hover="link" href="/about"><span data-scramble-hover="target">About</span></a>
+      </nav>
+      <div class="quick-actions">
+        <a class="icon-link" href="https://www.instagram.com/sulay.ramos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+        <a class="icon-link" href="https://www.linkedin.com/in/sulay-ramos/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon brand-icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg></a>
+        <a class="icon-link" href="mailto:sulayramos@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg></a>
+        <span class="action-divider" aria-hidden="true"></span>
+        <a class="icon-link" data-cv-download download="Sulay-Ramos-CV.pdf" href="/cv/Sulay-Ramos-CV.pdf" aria-label="Download CV"><svg class="icon" aria-hidden="true"><use href="#icon-file-down"></use></svg></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu" data-nav-toggle><svg class="icon nav-open-icon" aria-hidden="true"><use href="#icon-menu"></use></svg><svg class="icon nav-close-icon" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+      </div>
+    </header>
+    <main class="blog-article">
+      <a class="case-back" href="/blog.html"><svg class="icon" aria-hidden="true"><use href="#icon-arrow-left"></use></svg>Back to articles</a>
+      <article>
+        <header class="blog-article-hero">
+          <p class="eyebrow">Prototype Thinking / 10 Sep 2026</p>
+          <h1>Prototype first, platform later</h1>
+          <p>A prototype is not a smaller version of the final product. It is a way to learn what deserves to be built.</p>
+          <img src="../assets/blog/prototype-first.png" alt="Abstract staged product development path from idea to prototype and pilot">
+        </header>
+        <div class="blog-article-body">
+          <p>Many good digital ideas become too large too early. A team sees a workflow problem, imagines a full platform and starts collecting requirements for the finished system before the most important assumption has been tested.</p>
+          <p>That is risky. Not because building is bad, but because building too much can hide the real question. A prototype should not prove that a team can produce screens. It should prove whether the chosen approach makes the work clearer, faster, safer or easier to own.</p>
+          <h2>Different stages answer different questions</h2>
+          <p>A proof of concept asks: can this technically work? A prototype asks: does this interaction or workflow make sense? An MVP asks: can a minimal version deliver real value? A pilot asks: does it hold up with real users, real constraints and a real operating rhythm?</p>
+          <p>When those stages get mixed together, projects drift. A prototype becomes overloaded with production expectations. An MVP becomes a half-finished platform. A pilot starts before support, ownership and risk have been discussed.</p>
+          <h2>The smaller question is often stronger</h2>
+          <p>The best prototype questions are specific. Can we reduce double entry in this workflow? Can a manager compare improvement ideas more easily? Can we detect the right risk signal from safe dummy data? Can a dashboard support one concrete decision?</p>
+          <p>Those questions are small enough to test, but important enough to change direction.</p>
+          <h2>Why environment matters</h2>
+          <p>Prototype thinking also needs a safe place to work. That is why my secure OTAP and validation environment matters in the portfolio. It is not just a technical lab. It represents a way of building where experiments can be separated, monitored and adjusted before they touch more sensitive work.</p>
+          <p>For AI and automation projects, that matters even more. Teams often want to test ideas with real data too soon. A safer route is to model the workflow, create representative dummy data and validate the decision path before production information is involved.</p>
+          <h2>A useful prototype brief</h2>
+          <p>Before building, write the prototype brief:</p>
+          <ul>
+            <li>Which assumption are we testing?</li>
+            <li>Who needs to use or judge the prototype?</li>
+            <li>Which data can we safely simulate?</li>
+            <li>What does success look like after one or two weeks?</li>
+            <li>What decision will we make after the test?</li>
+          </ul>
+          <p>If those questions are clear, the prototype becomes a learning tool. If they are vague, the build usually becomes bigger than it needs to be.</p>
+          <aside class="blog-callout">
+            <strong>Practical rule</strong>
+            <p>Do not build the platform to discover the question. Build the prototype to answer it. <a href="../work/oase-innovation-platform">See how that shows up in the OASE Idea Workflow case.</a></p>
+          </aside>
+        </div>
+      </article>
+    </main>
+    <script src="../script.js?v=blog-layout-4"></script>
+  </body>
+</html>

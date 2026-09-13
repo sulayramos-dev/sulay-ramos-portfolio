@@ -18,13 +18,22 @@ const types = {
   ".svg": "image/svg+xml; charset=utf-8",
   ".webmanifest": "application/manifest+json; charset=utf-8",
   ".webp": "image/webp",
+  ".woff": "font/woff",
   ".md": "text/markdown; charset=utf-8"
 };
 
 createServer((request, response) => {
   const url = new URL(request.url || "/", `http://localhost:${port}`);
   const requested = url.pathname === "/" ? "/index.html" : decodeURIComponent(url.pathname);
-  const filePath = normalize(join(root, requested));
+  let filePath = normalize(join(root, requested));
+
+  if (existsSync(filePath) && statSync(filePath).isDirectory()) {
+    filePath = normalize(join(filePath, "index.html"));
+  }
+
+  if (!existsSync(filePath) && !extname(requested)) {
+    filePath = normalize(join(root, `${requested}.html`));
+  }
 
   if (!filePath.startsWith(normalize(root)) || !existsSync(filePath) || !statSync(filePath).isFile()) {
     response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
@@ -33,6 +42,7 @@ createServer((request, response) => {
   }
 
   response.writeHead(200, {
+    "Cache-Control": "no-store",
     "Content-Type": types[extname(filePath)] || "application/octet-stream"
   });
   createReadStream(filePath).pipe(response);

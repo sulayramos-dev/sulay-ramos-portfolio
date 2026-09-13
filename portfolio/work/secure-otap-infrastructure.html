@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Secure OTAP Infrastructure | Sulay Ramos</title>
+    <meta name="description" content="A case study by Sulay Ramos about creating a safer environment to validate technical change with control and visibility.">
+    <meta name="theme-color" content="#f8f7f4">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="../styles.css?v=homepage-toolkit-4">
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5" /><path d="m12 19-7-7 7-7" /></symbol>
+      <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7" /><path d="M7 7h10v10" /></symbol>
+      <symbol id="icon-file-down" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" /><path d="M14 2v6h6" /><path d="M12 12v6" /><path d="m9 15 3 3 3-3" /></symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1.2" /></symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.58c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.68H9.35V8.98h3.41v1.57h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.29ZM5.33 7.41a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12Zm1.78 13.04H3.55V8.98h3.56v11.47Z" /></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" /><path d="m22 6-10 7L2 6" /></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.82 19.82 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.82 19.82 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.67 2.8a2 2 0 0 1-.45 2.11L8.09 9.87a16 16 0 0 0 6 6l1.24-1.24a2 2 0 0 1 2.11-.45c.9.32 1.84.54 2.8.67A2 2 0 0 1 22 16.92Z" /></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2 14.9 9.1 22 12 14.9 14.9 12 22 9.1 14.9 2 12 9.1 9.1 12 2Z" /></symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+    </svg>
+    <header class="masthead" aria-label="Primary navigation">
+      <a class="brand" href="/" aria-label="Sulay Ramos home"><strong>Sulay Ramos</strong><span>Software & Operations</span></a>
+      <nav class="main-nav" id="primary-nav" aria-label="Portfolio">
+        <a data-scramble-hover="link" href="/#work"><span data-scramble-hover="target">Work</span></a>
+        <a data-scramble-hover="link" href="/#toolkit" aria-label="Toolkit"><span data-scramble-hover="target">Toolkit</span></a>
+        <a data-scramble-hover="link" href="/blog.html"><span data-scramble-hover="target">Blog</span></a>
+        <a data-scramble-hover="link" href="/about"><span data-scramble-hover="target">About</span></a>
+      </nav>
+      <div class="quick-actions">
+        <a class="icon-link" href="https://www.instagram.com/sulay.ramos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+        <a class="icon-link" href="https://www.linkedin.com/in/sulay-ramos/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon brand-icon" aria-hidden="true"><use href="#icon-linkedin"></use></svg></a>
+        <a class="icon-link" href="mailto:sulayramos@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg></a>
+        <span class="action-divider" aria-hidden="true"></span>
+        <a class="icon-link" data-cv-download download="Sulay-Ramos-CV.pdf" href="/cv/Sulay-Ramos-CV.pdf" aria-label="Download CV"><svg class="icon" aria-hidden="true"><use href="#icon-file-down"></use></svg></a>
+        <button class="ask-button" type="button" aria-expanded="false" aria-controls="sr-ai-chat" data-ai-chat-toggle><span data-ai-chat-label>Ask SR AI</span> <svg class="icon" aria-hidden="true"><use href="#icon-spark"></use></svg></button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu" data-nav-toggle><svg class="icon nav-open-icon" aria-hidden="true"><use href="#icon-menu"></use></svg><svg class="icon nav-close-icon" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+      </div>
+    </header>
+    <div class="ai-chat" id="sr-ai-chat" data-ai-chat data-chat-state="closed" aria-hidden="true">
+      <button class="ai-chat__overlay" type="button" aria-label="Close SR AI" data-ai-chat-close></button>
+      <aside class="ai-chat__panel" role="dialog" aria-modal="true" aria-labelledby="sr-ai-title" tabindex="-1" data-ai-chat-panel>
+        <header class="ai-chat__header">
+          <button class="ask-button ai-chat__close" type="button" aria-label="Close SR AI" data-ai-chat-close><span>Close AI</span><svg class="icon" aria-hidden="true"><use href="#icon-x"></use></svg></button>
+        </header>
+        <div class="ai-chat__window" aria-live="polite">
+          <div class="ai-chat__content">
+            <section class="ai-chat__intro"><h2 id="sr-ai-title">Hi there!<br>Ask anything about Sulay</h2></section>
+            <div class="ai-chat__suggestions" aria-label="Suggested questions">
+              <button type="button" disabled><span aria-hidden="true">&rarr;</span> How does Sulay approach complex delivery?</button>
+              <button type="button" disabled><span aria-hidden="true">&rarr;</span> Which case should I explore first?</button>
+              <button type="button" disabled><span aria-hidden="true">&rarr;</span> How does he connect strategy, systems and execution?</button>
+            </div>
+          </div>
+          <div class="ai-chat__message ai-chat__message--typing" data-ai-chat-loader><span class="ai-chat__avatar" aria-hidden="true"></span><span class="ai-chat__typing" aria-label="SR AI is typing"><span></span><span></span><span></span></span></div>
+          <div class="ai-chat__message ai-chat__message--answer" data-ai-chat-message hidden><span class="ai-chat__avatar" aria-hidden="true"></span><p data-ai-chat-output></p></div>
+          <div class="ai-chat__composer"><div class="ai-chat__limit"><span>Questions available:</span><strong>soon</strong></div><div class="ai-chat__input-line"><span>Ask about Sulay...</span><button type="button" disabled aria-label="SR AI input coming soon"><svg class="icon" aria-hidden="true"><use href="#icon-spark"></use></svg></button></div></div>
+        </div>
+      </aside>
+    </div>
+    <main class="case-page">
+      <section class="case-hero case-hero--otap">
+        <div class="case-hero-copy"><h1>A secure OTAP setup that gives teams a safer place to validate change</h1></div>
+        <figure class="case-hero-visual"><img src="../assets/imagegen-candidates/2026-09-10/secure-validation-environment-candidate.png" alt="Secure validation environment with build, validate, monitor and deploy stages"></figure>
+      </section>
+      <section class="case-meta-grid" aria-label="Case summary">
+        <div><span>Role</span><strong>Infrastructure architecture<br>Platform thinking</strong></div>
+        <div><span>Scope</span><strong>Secure OTAP<br>Monitoring<br>Access</strong></div>
+        <div><span>Tools</span><strong>Linux<br>Podman<br>NGINX<br>Grafana</strong></div>
+        <div><span>Context</span><strong>Validation environment</strong></div>
+      </section>
+      <section class="case-proof-grid" aria-label="Case breakdown">
+        <article><span>Problem</span><h2>New concepts need a controlled environment before they touch production-like work.</h2><p>Without clear boundaries, testing depends too much on manual setup, shared environments and unclear access routes.</p></article>
+        <article><span>Solution</span><h2>The environment was structured around access, deployment, monitoring and separated responsibilities.</h2><p>That created a safer validation space where technical ideas could be tested with more control and visibility.</p></article>
+      </section>
+      <section class="case-evidence">
+        <header><p class="eyebrow">Visual Proof</p><h2>A validation environment with operational discipline.</h2></header>
+        <div class="case-evidence-grid">
+          <figure><img src="../assets/imagegen-candidates/2026-09-10/otap-control-layer-proof-candidate.png" alt="OTAP control layer with development, test and production stages"><figcaption>Management layer for controlled rollout and environment visibility.</figcaption></figure>
+          <figure><img src="../assets/imagegen-candidates/2026-09-10/otap-access-filter-proof-candidate.png" alt="Access filtering and validation before data reaches a test environment"><figcaption>Access and filtering as part of the validation and security model.</figcaption></figure>
+          <figure><img src="../assets/imagegen-candidates/2026-09-10/otap-observability-proof-candidate.png" alt="Observability dashboard for availability, resources and performance"><figcaption>Monitoring view for availability, resources and performance.</figcaption></figure>
+        </div>
+      </section>
+      <section class="case-result-grid" aria-label="Result and contribution">
+        <article><span>Result</span><h2>Teams get more confidence before moving ideas further into delivery.</h2><p>The setup creates room to test technical ideas while keeping security, observability and repeatability in view.</p></article>
+        <article><span>Contribution</span><h2>What I helped shape.</h2><ul class="case-contribution-list"><li>Designed the environment as a small platform, not a loose technical sandbox.</li><li>Kept access, monitoring, DNS and deployment responsibilities separated.</li><li>Made validation easier without lowering operational control.</li></ul></article>
+      </section>
+      <section class="case-takeaway"><p class="eyebrow">What this shows</p><h2>A safer foundation for teams that need to test, learn and deliver with control.</h2><p>Useful when technical delivery needs room to move without creating avoidable operational risk.</p></section>
+      <section class="case-reachout" aria-label="Contact about this case"><p>Want to discuss what this could mean in practice?</p><a href="mailto:sulayramos@gmail.com">Email me</a></section>
+      <footer id="contact" class="case-contact-footer" aria-label="Contact"><div class="footer-cta"><p>Let's discuss your</p><div><span>next</span><svg class="footer-arrow" aria-hidden="true" viewBox="0 0 86 56" fill="none"><path d="M86 28 58 56l-5.6-5.6 18.48-18.48H0V24h70.8L52.4 5.6 58 0l28 28Z" fill="currentColor" /></svg><span class="scramble-loop" data-scramble-loop data-scramble-words="step|idea|project|hire">step</span></div></div><div class="footer-buttons"><a href="mailto:sulayramos@gmail.com"><svg class="icon footer-button-icon" aria-hidden="true"><use href="#icon-mail"></use></svg><span>Email me</span></a><a href="tel:+31644315834"><svg class="icon footer-button-icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>Call me</span></a></div><section class="footer-meta" aria-label="Profile details"><p>v.2.1.2 Updated 9 Sep 2026</p><div><p>Sulay Ramos</p><p>Software & Operations</p><p>Based in the Netherlands</p></div><p id="local-time">Europe/Amsterdam</p></section></footer>
+    </main>
+    <script src="../script.js?v=visible-typing-audio"></script>
+  </body>
+</html>
