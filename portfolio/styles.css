@@ -1803,6 +1803,10 @@ h3 {
   padding-top: clamp(54px, 7vw, 102px);
 }
 
+.featured-screen + .home-toolkit {
+  padding-top: clamp(28px, 4vw, 56px);
+}
+
 .home-toolkit .screen-title {
   margin-bottom: clamp(38px, 5vw, 62px);
 }
@@ -3427,6 +3431,10 @@ h3 {
     min-height: auto;
     padding-bottom: 74px;
     padding-top: 86px;
+  }
+
+  .featured-screen + .home-toolkit {
+    padding-top: 42px;
   }
 
   .home-toolkit .screen-title {
