@@ -1,6 +1,6 @@
 # Sulay Ramos · Software & Operations portfolio
 
-[Explore my current AI portfolio](https://sulayramos.com/gh) · [LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
+[Explore my current AI portfolio](https://sulayramos.com/readme) · [LinkedIn](https://www.linkedin.com/in/sulay-ramos/)
 
 This repository preserves an earlier version of my portfolio. It documents my work in software development and operations. It shows how I translate operational problems into interfaces, data models and workflows.
 
